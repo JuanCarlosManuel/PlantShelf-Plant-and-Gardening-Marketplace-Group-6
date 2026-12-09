@@ -22,3 +22,4 @@ Plant hobbyists and home gardeners struggle to find reliable local sellers for s
 |------|------|
 | Juan Carlos Manuel | Team Leader |
 | Joshua Aaron Magbanua | Member |
+| Franz Yuri Mangaron | Member |
